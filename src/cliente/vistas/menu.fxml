@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="cliente.MenuController"
+      spacing="20"
+      alignment="CENTER"
+      prefWidth="400"
+      prefHeight="300">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <children>
+
+        <Label text="Menú Principal" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <Button text="Calculadora" onAction="#abrirCalc" prefWidth="200"/>
+        <Button text="Cuestionario" onAction="#abrirQuiz" prefWidth="200"/>
+
+    </children>
+</VBox>

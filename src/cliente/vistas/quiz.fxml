@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="cliente.QuizController"
+      spacing="15"
+      alignment="TOP_LEFT"
+      prefWidth="600"
+      prefHeight="400">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <children>
+
+        <!-- 🧠 Pregunta (YA NO SE CORTA) -->
+        <Label fx:id="lblPregunta"
+               wrapText="true"
+               style="-fx-font-size: 16px; -fx-font-weight: bold;"
+               maxWidth="550"/>
+
+        <!-- Opciones -->
+        <VBox spacing="10">
+
+            <children>
+
+                <RadioButton fx:id="opA" text="A" wrapText="true">
+                    <toggleGroup>
+                        <ToggleGroup fx:id="grupo"/>
+                    </toggleGroup>
+                </RadioButton>
+
+                <RadioButton fx:id="opB" text="B" toggleGroup="$grupo" wrapText="true"/>
+                <RadioButton fx:id="opC" text="C" toggleGroup="$grupo" wrapText="true"/>
+                <RadioButton fx:id="opD" text="D" toggleGroup="$grupo" wrapText="true"/>
+
+            </children>
+
+        </VBox>
+
+        <Button text="Siguiente" onAction="#siguiente" prefWidth="150"/>
+
+        <Label fx:id="lblEstado"/>
+
+    </children>
+</VBox>
